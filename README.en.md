@@ -4,6 +4,14 @@
   <a href="./README.md">Simplified Chinese</a>
   |
   <strong>English</strong>
+  |
+  <a href="./README.ja.md">日本語</a>
+  |
+  <a href="./README.ko.md">한국어</a>
+  |
+  <a href="./README.es.md">Español</a>
+  |
+  <a href="./README.pt-BR.md">Português</a>
 </p>
 
 Open File Viewer is a file preview SDK for modern web applications. It brings PDFs, Office documents, images, audio and video, archives, emails, drawings, 3D files, GIS data, and source code into one controlled container, with support for vanilla JavaScript, React, Vue, and Svelte.
