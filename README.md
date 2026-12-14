@@ -903,3 +903,22 @@ Open File Viewer will continue improving format preview, framework integration, 
 ## License
 
 [MIT](./LICENSE)
+
+
+## Configuration
+
+open-file-viewer uses environment variables or a `.env` file for configuration.
+
+### Required
+| Variable | Description | Default |
+|----------|-------------|---------|
+| `DATABASE_URL` | JDBC connection string | `jdbc:sqlite:open-file-viewer.db` |
+| `LOG_LEVEL` | Logging level | `INFO` |
+
+### Optional
+| Variable | Description |
+|----------|-------------|
+| `CACHE_TTL` | Cache lifetime in seconds |
+| `FEATURE_NEW_UI` | Enable experimental UI |
+
+Copy `.env.example` to `.env` and edit accordingly.
